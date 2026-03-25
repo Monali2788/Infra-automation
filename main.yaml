@@ -1,0 +1,7 @@
+---
+- name: "Install apache"
+  hosts: localhost
+  become: true
+  roles:
+    - telcom.servers.apache_server
+    - telcom.servers.mariadb_server
